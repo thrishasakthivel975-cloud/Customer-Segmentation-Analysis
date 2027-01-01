@@ -1,0 +1,54 @@
+{
+  "rows_original": 2240,
+  "rows_after_deduplication": 2240,
+  "duplicate_rows_found": 0,
+  "missing_income_values_imputed": 24,
+  "features_used": [
+    "Income",
+    "Age",
+    "Recency",
+    "Total_Spend",
+    "Total_Purchases",
+    "NumWebVisitsMonth",
+    "NumDealsPurchases",
+    "Total_Household_Children"
+  ],
+  "candidate_k": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "selected_k": 2,
+  "selected_silhouette_score": 0.29654961074339853,
+  "segment_profile": [
+    {
+      "Cluster": 0,
+      "Customer_Count": 924,
+      "Average_Age": 47.15,
+      "Average_Income": 72253.2,
+      "Average_Total_Spend": 1198.37,
+      "Average_Total_Purchases": 19.41,
+      "Average_Recency": 49.31,
+      "Average_Web_Visits": 3.59,
+      "Average_Deal_Purchases": 1.84,
+      "Average_Campaign_Acceptances": 0.77,
+      "Segment_Name": "High Spend Segment"
+    },
+    {
+      "Cluster": 1,
+      "Customer_Count": 1316,
+      "Average_Age": 43.82,
+      "Average_Income": 38184.73,
+      "Average_Total_Spend": 189.74,
+      "Average_Total_Purchases": 7.71,
+      "Average_Recency": 48.97,
+      "Average_Web_Visits": 6.53,
+      "Average_Deal_Purchases": 2.66,
+      "Average_Campaign_Acceptances": 0.22,
+      "Segment_Name": "Lower Spend Segment"
+    }
+  ]
+}
